@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+*.pre_*
+*.orig
+checkpoints/
+results/
+data/
+logs/
+figures/
+.DS_Store
